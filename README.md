@@ -12,8 +12,7 @@ I'm expanding my hands-on technical expertise in cloud engineering, systems admi
 ## 🛠️ Technical Skills
 
 ### Cloud, Security & Infrastructure
-- AWS: EC2, S3, IAM, VPC, CloudWatch, CloudTrail, SNS
-- AWS CLI
+- AWS: EC2, S3, IAM, VPC, CloudWatch, CloudTrail, SNS, CLI
 - Network segmentation and security groups
 - Identity and access management
 - Least-privilege access
